@@ -1,0 +1,15 @@
+version: '1.0'
+name: template-large-filter
+variables:
+  enabled: true
+  delimiter: "%"
+  filePatterns:
+    mode: exclude
+    patterns:
+      - "**/*.log"
+      - "**/*.tmp"
+  inquirerQuestions:
+    - name: projectName
+      type: input
+      required: true
+      default: lf
